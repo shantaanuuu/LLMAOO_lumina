@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "1067494958684",
+    "project_id": "lumina-2c0bf",
+    "storage_bucket": "lumina-2c0bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067494958684:android:28f9d4e54923aa3cbc2899",
+        "android_client_info": {
+          "package_name": "com.example.lumina"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1067494958684-badist765b2vtum272lnho4f9e44qneo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lumina",
+            "certificate_hash": "ab338e091d5cdae1043de449cec0da7d9c5576b5"
+          }
+        },
+        {
+          "client_id": "1067494958684-d1145bj7idde4jmlfgd1ajio2bed1hup.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lumina",
+            "certificate_hash": "e0ade90d94828710bb31663e72ad983ac6ca7f52"
+          }
+        },
+        {
+          "client_id": "1067494958684-k297t1b1jnukgp60b40dmnsm26u2muhr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lumina",
+            "certificate_hash": "aaff9ca04fe35b000f40f1640f83fa3a9e7bac75"
+          }
+        },
+        {
+          "client_id": "1067494958684-j3nb8a9uvnc0j3giqkiug08c783m078r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTagIs3paVmN7JA3bFLNbCHzm-a2G_W8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1067494958684-j3nb8a9uvnc0j3giqkiug08c783m078r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1067494958684-kiras6012bsibth7q9d59l8msvlm0hsb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lumina"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
